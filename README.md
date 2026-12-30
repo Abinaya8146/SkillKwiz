@@ -22,22 +22,33 @@ SkillKwiz is a web-based platform designed to connect employees, employers, and 
 ## Installation and Setup
 
 1. Clone the repository:
-   `git clone https://github.com/Abinaya8146/SkillKwiz.git`
+   ```bash
+   git clone https://github.com/Abinaya8146/SkillKwiz.git
+   ```
 
 2. Navigate to the project:
-   `cd SkillKwiz`
+   ```bash
+   cd SkillKwiz
+   ```
 
 3. Install dependencies:
-   `npm install`
+   ```bash
+   npm install
+   ```
 
 4. Start the development server:
-   `npm run dev`
+   ```bash
+   npm run dev
+   ```
 
 5. Open in browser:
    `http://localhost:3000`
 
 ## Deployment
+
 Deployed using Vercel.
+
+**Live Website:** https://skill-kwiz-hvd2.vercel.app/
 
 ## GitHub Repository
 https://github.com/Abinaya8146/SkillKwiz
