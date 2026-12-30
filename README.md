@@ -48,7 +48,7 @@ SkillKwiz is a web-based platform designed to connect employees, employers, and 
 
 Deployed using Vercel.
 
-**Live Website:** https://skill-kwiz-hvd2.vercel.app/
+**Live Website:** https://skill-kwiz-hvd2.vercel.app
 
 ## GitHub Repository
 https://github.com/Abinaya8146/SkillKwiz
